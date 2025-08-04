@@ -1,0 +1,2 @@
+loss,train_loss,iter,timestamp,checkpoint_dir_name,should_checkpoint,done,training_iteration,trial_id,date,time_this_iter_s,time_total_s,pid,hostname,node_ip,time_since_restore,iterations_since_restore
+3.3573048448562623,3.318228546380997,500,1754038594,checkpoint_000000,True,True,1,353d5_00039,2025-08-01_09-56-34,33.349971532821655,33.349971532821655,1665054,hazel,134.226.38.6,33.349971532821655,1
